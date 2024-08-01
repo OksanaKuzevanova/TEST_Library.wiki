@@ -1,3 +1,3 @@
 * [PIELINKOTS FAILS: TEHNISKĀ PASE ATTĪRĪTĀ ŪDENS TVERTNE 3000 I](https://github.com/OksanaKuzevanova/TEST_Library/blob/main/_AISIS/Tehniska_pase_ud.tertne_3000L.PDF)
 * [PIELINKOTS FAILS: ATBILDĪBAS DEKLARĀCIJA](https://github.com/OksanaKuzevanova/TEST_Library/blob/main/_AISIS/Atb.dekl..PDF)
-* [NEW PAGE](https://github.com/OksanaKuzevanova/TEST_Library/wiki/AISIS-%E2%80%90-RA%C5%BDOT%C4%80JA-_-PIEG%C4%80D%C4%80T%C4%80JA-ATBILD%C4%AABAS-DEKLAR%C4%80CIJA)
+* [NEW PAGE](https://github.com/OksanaKuzevanova/TEST_Library/wiki/AISIS-(LAPA)-%E2%80%90-RA%C5%BDOT%C4%80JA-_-PIEG%C4%80D%C4%80T%C4%80JA-ATBILD%C4%AABAS-DEKLAR%C4%80CIJA)
