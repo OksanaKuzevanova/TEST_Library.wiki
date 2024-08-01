@@ -1,7 +1,7 @@
 Welcome to the TEST_Library wiki!
 
-## 1. [AISIS PROJECT](https://github.com/OksanaKuzevanova/TEST_Library/wiki/AISIS)
-## 2. [ALFA LAVAL PROJECT](https://github.com/OksanaKuzevanova/TEST_Library/wiki/AISIS)
+## 1. [AISIS PROJECT / PAGE](https://github.com/OksanaKuzevanova/TEST_Library/wiki/AISIS)
+## 2. [ALFA LAVAL PROJECT / LIBRARY](https://github.com/OksanaKuzevanova/TEST_Library/tree/main/_ALFA%20LAVAL)
 
 ***
 
