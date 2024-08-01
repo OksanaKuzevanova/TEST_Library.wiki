@@ -1,0 +1,2 @@
+* [TEHNISKĀ PASE ATTĪRĪTĀ ŪDENS TVERTNE 3000 I](https://github.com/OksanaKuzevanova/TEST_Library/blob/main/_AISIS/Tehniska_pase_ud.tertne_3000L.PDF)
+* [ATBILDĪBAS DEKLARĀCIJA](https://github.com/OksanaKuzevanova/TEST_Library/blob/main/_AISIS/Atb.dekl..PDF)
